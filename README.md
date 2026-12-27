@@ -1,5 +1,10 @@
 # Rocky
 
+<p align="center">
+  <img src="https://my-website-1p4.pages.dev/projects/rocky/rocky-01.jpeg" alt="Rocky v1 assembled" width="420">
+  <img src="https://my-website-1p4.pages.dev/projects/rocky/rocky-02.jpeg" alt="Rocky v1 detail" width="420">
+</p>
+
 3D-printed 12-DOF quadruped. A ROS 2 pipeline on a Jetson Orin Nano generates a trot gait, solves leg IK and streams servo angles over serial to two microcontrollers. Legged counterpart to [Jeff](https://github.com/jannestiefel/jeff).
 
 Built with Chris. Status: v1 assembled and walks straight. On hold.
